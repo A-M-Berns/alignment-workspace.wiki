@@ -1,29 +1,28 @@
-**Program**
-
 - [Home](Home)
+
+**The Research Program**
+
 - [Architecture](Architecture)
-- [Current boundaries and open questions](Current-Boundaries-and-Open-Questions)
-- [Roadmap](Roadmap)
-- [Glossary](Glossary)
-- [Sources](Sources)
 
 **Normativity**
 
 - [Overview](Normativity)
-- [Statics and scorekeeping](Statics-and-Scorekeeping)
-- [Answerability, auditability, and efficacy](Answerability-Auditability-and-Efficacy)
-- [Quantitative layer](Quantitative-Layer)
-- [Learning theorem program](Learning-Theorem-Program)
-- [Legitimacy](Legitimacy)
-- [Write access and laundering](Write-Access-and-Laundering)
+  - [Reasons, Answerability, and the Score](Reasons-Answerability-and-the-Score)
+  - [Normative Response Learning](Normative-Response-Learning)
+
+**Legitimacy**
+
+- [The Bridge](Legitimacy)
 
 **Deference**
 
 - [Overview](Deference)
-- [Logical Induction background](Logical-Induction-Background)
-- [Deference Done Better](Deference-Done-Better)
-- [Corrigibility program](Corrigibility-Program)
-- [Delegation versus simulation](Delegation-vs-Simulation)
-- [Prediction versus authorization](Prediction-vs-Authorization)
-- [Corrective reachability and foreclosure](Corrective-Reachability-and-Foreclosure)
-- [Competence and calibration](Competence-and-Calibration)
+  - [Logical Induction and Deference](Logical-Induction-and-Deference)
+  - [What Deference Requires](What-Deference-Requires)
+  - [Corrigibility](Corrigibility)
+
+**Reference**
+
+- [Roadmap](Roadmap)
+- [Glossary](Glossary)
+- [Sources](Sources)

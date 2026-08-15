@@ -1,27 +1,61 @@
 # Alignment Workspace
 
-This program studies how a bounded reasoner can remain answerable while revising its judgments, and how a person can retain effective corrective authority while using better-informed cognition. It has two research lines:
+How can a powerful reasoner improve without treating every correction as one
+more signal to optimize around? And how can a person use a more capable future
+process without giving that process the power to decide what counts as a valid
+correction?
 
-- [Normativity](Normativity) develops reasons-and-warrant statics, relational scorekeeping, practical answerability, quantitative books, and a learning-theorem program.
-- [Deference](Deference) studies Logical-Induction-native deference and corrigibility.
-- [Legitimacy](Legitimacy) is a Normativity subproject and the bridge between the lines: it studies their shared relational representation, write separation, and the tension between protecting authority and preventing self-laundering.
+This research program studies those questions together. Learning from reasons
+is harder than optimizing a fixed objective because the relevant reasons,
+permissions, challenges, and standards may themselves change. Being corrigible
+is harder than predicting or obeying a person because a system can preserve the
+appearance of consultation while removing the person's effective role.
 
-The [Architecture](Architecture) page is the program's hypothesis ledger. The [Roadmap](Roadmap) records aspirations rather than commitments. The [Glossary](Glossary) gives the canonical human exposition of terms; the repository carries the machine-readable labels and identifier mappings.
+The program has two research lines and one bridge:
 
-[Current boundaries and open questions](Current-Boundaries-and-Open-Questions) collects the interfaces that presently lack a registered answer.
+- **[Normativity](Normativity)** asks when a reasoner counts as responding
+  appropriately to reasons and improving within a public practice.
+- **[Deference](Deference)** asks when a more capable reasoner can safely trust
+  and preserve a future human-guided process.
+- **[Legitimacy](Legitimacy)** asks what must remain true of that process so
+  deference does not merely preserve manipulation, self-authorization, or
+  corruption.
 
-## Wiki and repository
+The bridge matters because good bookkeeping is not enough. A record may track
+every debt while the surrounding process prevents a challenge from reaching its
+target. Conversely, a corrective power may remain causally available while the
+system gives it no legitimate standing. The work separates these properties
+before asking how they compose.
 
-The wiki is the maintainer's human register: definitions, interpretation, and conceptual synthesis live here. The [repository](https://github.com/A-M-Berns/alignment-workspace) is the lab: statements of record, experiments, proofs, checkers, registries, specifications, priorities, and CI live there. Repository rules and structured state, not this wiki, instruct contributors and agents.
+## Where to start
 
-Repository citations here are pinned to an immutable commit. A citation names a round and its verbatim verdict where one exists; future edits should preserve that pinning convention.
+**New to the project:** read [Architecture](Architecture) for the common shape,
+then follow either [Normativity](Normativity) or [Deference](Deference).
 
-## Status labels
+**Looking for current research status:** read the status section on the relevant
+line and then [Roadmap](Roadmap). Each technical page ends with immutable links
+to the underlying evidence.
 
-Every substantive research claim uses one of these labels:
+## How to read status
 
-- **Established — _epistemic class_.** The claim has crossed the repository's promotion boundary into its sole claim registry, and the label repeats its registered class verbatim: `lean-proved`, `enumeration-verified`, `witness-checked`, `contributor-checked`, or `test-supported`.
-- **Aspirational.** The statement describes the intended program; it claims no mathematical backing.
-- **Open.** The statement is a named question or an unregistered result. A completed round may supply evidence and a verdict without promoting a claim into current workspace state.
+- **Established — _epistemic class_** means a claim is registered in the
+  workspace and repeats its exact class: `lean-proved`,
+  `enumeration-verified`, `witness-checked`, `contributor-checked`, or
+  `test-supported`.
+- **Open / unregistered** covers both unanswered questions and current research
+  results that have not crossed the workspace's explicit promotion boundary.
+  The page states which is which.
+- **Aspirational** describes a research direction and claims no mathematical
+  backing.
 
-The present substantive research corpus is unregistered. This wiki therefore cites its round evidence and verdicts but does not relabel it Established. The registered claims are two compilation-chain smoke tests and one checker-schema example; none bears the program's substantive interpretation.
+The substantive results discussed here are currently unregistered. Their exact
+round verdicts and evidence strengths are preserved, but the wiki does not
+upgrade them to Established.
+
+## Wiki and lab
+
+This wiki is the human-facing conceptual register. The
+[repository](https://github.com/A-M-Berns/alignment-workspace) is the lab: proofs,
+experiments, statements of record, structured state, and verification live
+there. Evidence links in the wiki use immutable commit pins; the repository's
+rules and state, not the wiki, instruct contributors and agents.

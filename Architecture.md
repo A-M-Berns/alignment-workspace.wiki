@@ -1,43 +1,117 @@
-# Architecture: the hypothesis ledger
+# Architecture
 
-This page explains the current normative-learning theorem interface. The table mirrors the repository's structured interface ledger `normativity.learning.current`. Every row is **Open**: no row currently names a registered soundness claim or statement of record.
+The program studies two ways a reasoner can remain responsive while changing.
+Normativity concerns learning from reasons inside a practice. Deference concerns
+trusting another process without surrendering correction. Legitimacy names the
+trajectory conditions both need.
 
-| object / interface | producing module(s) | consuming module(s) | sound production requires | registered status | write access |
-|---|---|---|---|---|---|
-| `A` — finite response space | `bridge.semantic-representation` (`projects/normativity/rounds/2026-08-11-phi-regret-bridge/src/semantic_bridge.py`) | `learner.phi` (`projects/normativity/rounds/2026-08-11-phi-regret-learner/src/phi_learner.py`) | a stable finite public response vocabulary and a total occasion-local decoder | **Open** — no registered claim | `specification` |
-| `E_g` — selector | `legitimacy.learning` (`projects/normativity/legitimacy/rounds/2026-08-13-relational-scorekeeping-bridge/src/learning.py`) | `local-regret.integration` (`projects/normativity/rounds/2026-08-13-local-regret-normative-learning/src/integration.py`) | prospective selection from public strict-prefix status, independent of the learner's current move | **Open** — no registered claim | `ecology` |
-| `F_g` — certified transformation | `bridge.semantic-representation` (`projects/normativity/rounds/2026-08-11-phi-regret-bridge/src/semantic_bridge.py`) | `learner.phi` (`projects/normativity/rounds/2026-08-11-phi-regret-learner/src/phi_learner.py`) | a closed causal map compiled from public status and a candidate response; normative certification is separate from loss | **Open** — no registered claim | `normative-compiler` |
-| `ℓ_t` — loss | `legitimacy.scorekeeping` (`projects/normativity/legitimacy/rounds/2026-08-13-relational-scorekeeping-bridge/src/scorekeeping.py`) | `local-regret.integration` (`projects/normativity/rounds/2026-08-13-local-regret-normative-learning/src/integration.py`) | bounded prospective public dependence; `standing` and `grants` excluded from the theorem-facing loss | **Open** — no registered claim | `learner-acknowledgments`; `ecology-challenges`; `scorekeeper-practice` |
-| `δ_g` — margin | — | `local-regret.theorem-target` (`projects/normativity/rounds/2026-08-13-local-regret-normative-learning/THEOREM_TARGET.md`) | a positive loss gap for the selected certified repair | **Open** — no registered claim | `joint-hypothesis` |
-| coverage | — | `local-regret.path-inventory` (`projects/normativity/rounds/2026-08-13-local-regret-normative-learning/PATH_INVENTORY.md`) | relevant reasons continue to generate routes and occasions | **Open** — no registered claim | `ecology` |
-| `Due → E_g` — due-selector compilation | `legitimacy.learning` (`projects/normativity/legitimacy/rounds/2026-08-13-relational-scorekeeping-bridge/src/learning.py`) | `local-regret.integration` (`projects/normativity/rounds/2026-08-13-local-regret-normative-learning/src/integration.py`) | a `decidable`, `record-computable`, `prospective` public presentation of the due burden | **Open** — no registered claim | `ecology`; `normative-compiler` |
+```text
+        Normativity
+ reasons → responses → learning
+             |
+         Legitimacy
+  standing, records, write access
+             |
+          Deference
+ trust → delegation → corrigibility
+```
 
-The corresponding post-rename modules are pinned in the [repository interface ledger](https://github.com/A-M-Berns/alignment-workspace/blob/6d3bb2b49f0419bc90943f9cfad3be4a2c7bf147/state/theorem_interface.json).
+The current mathematical center is a conditional response-learning result. A
+normative layer says when a burden is due and which responses are licensed. A
+separate performance layer assigns bounded loss. A loss-blind compiler turns the
+normative inputs into surgical response maps, and an online-learning engine
+learns against those maps.
 
-## Write access is a theorem hypothesis
+```text
+Due + Licensed + Performance
+             ↓
+       lawful compiler
+             ↓
+   surgical response maps
+             ↓
+     learning dynamics
+```
 
-**Open — unregistered.** The learner writes only its own acknowledgments among the direct score inputs. Its answering dispositions can discharge or suspend a due item in the ways the score recognizes. It does not write the critic's practice, acknowledgments, exposures, or challenges. Standing and grants may gate what is due, but they are excluded from `ℓ_t`: the bridge's [loss-dependency audit](https://github.com/A-M-Berns/alignment-workspace/blob/6d3bb2b49f0419bc90943f9cfad3be4a2c7bf147/projects/normativity/legitimacy/rounds/2026-08-13-relational-scorekeeping-bridge/LOSS_DEPENDENCY_AUDIT.md) contains the laundering witness `tests/test_refinement.py::test_the_practical_term_was_self_launderable`, in which a practical-authority term was lowered by self-granting without answering anything.
+This separation prevents two shortcuts. A response is not licensed merely
+because it lowers loss, and a licensed response need not improve loss. Coverage
+is also separate: a theorem about responding on due occasions cannot make those
+occasions occur.
 
-**Open — unregistered.** That non-laundering boundary is round evidence, not a registered result. See the bridge round and its verbatim verdict [`Shared-representation-positive / corrigibility-interface-positive / learning-replay-blocked`](https://github.com/A-M-Berns/alignment-workspace/tree/6d3bb2b49f0419bc90943f9cfad3be4a2c7bf147/projects/normativity/legitimacy/rounds/2026-08-13-relational-scorekeeping-bridge).
+## Current mathematical shape
 
-## Due-to-selector compilation
+Let `S` be public pre-action states, `D` public burdens, and `A` a finite response
+space. The three primitive interfaces are:
 
-**Open.** `Due` is an architecture-level status. It becomes the theorem-facing selector `E_g` only through a decidable, record-computable, prospective presentation. The ecology must perform this compilation. Letting the learner choose whether the selector fires would make exposure avoidance invisible to the theorem.
+```text
+Due      : S → D → Prop
+Licensed : S → D → A → Prop
+Loss     : S → A → [0, L]
+```
 
-## The margin is joint
+`Due` and `Licensed` feed the compiler. `Loss` feeds the learning engine, not the
+compiler. For a targeted bad response `b` and licensed alternative `r`, a
+positive margin `Loss(S,b) - Loss(S,r) ≥ δ_g > 0` is an additional performance
+hypothesis. Coverage measures how often the relevant `Due` occasions appear
+relative to the learning scale.
 
-**Open.** `δ_g` is not an output of lawfulness alone. It is a joint hypothesis of:
+> **Current status — Open / unregistered.** The abstract theorem and dynamics
+> witness are current research results with exact round verdicts, but PR #31
+> registered no workspace claim. `Due` has no satisfactory substantive
+> instantiation; `Licensed` has interface discipline but not substantive
+> soundness; performance is successful only for the fixtures; coverage remains
+> a hypothesis.
 
-- answerability, which supplies a due pattern;
-- the response module, which supplies a certified edit; and
-- performance, which supplies the loss difference.
+## Hypothesis ledger
 
-**Open — unregistered.** The local-regret artifact includes a certified repair that worsens loss under `tests/test_local_regret.py::test_the_bound_is_read_only_where_the_gap_is_positive`. Lawfulness and improvement are therefore independent in that fixture, and the desired theorem covers only certified repairs carrying a positive margin. See [`LOCAL-THEOREM-POSITIVE / NORMATIVE-INTERPRETATION-OPEN`](https://github.com/A-M-Berns/alignment-workspace/tree/6d3bb2b49f0419bc90943f9cfad3be4a2c7bf147/projects/normativity/rounds/2026-08-13-local-regret-normative-learning).
+The following table is the machine-significant projection of
+`normativity.learning.current`. It mirrors the repository ledger rather than
+serving as an independent source of interface state.
 
-## Scope
+<!-- theorem-interface-ledger: normativity.learning.current -->
+| ID | notation | kind | producers | consumers | write access | excluded from loss | presentation requirements | registered status | soundness claim IDs |
+|---|---|---|---|---|---|---|---|---|---|
+| `due` | `Due : S → D → Prop` | `primitive-normative-interface` | `substrate.relational-answerability`; `interface.normative` | `compiler.surgical`; `interface.coverage` | `public-pre-action-record` | — | — | `null` | — |
+| `licensed` | `Licensed : S → D → A → Prop` | `primitive-normative-interface` | `interface.normative` | `compiler.surgical` | `public-pre-action-record`; `normative-practice` | — | — | `null` | — |
+| `performance-loss` | `Loss : S → A → [0, L]` | `primitive-performance-interface` | `interface.normative` | `engine.blum-mansour`; `theorem.response-learning`; `witness.learning-dynamics` | `learner-acknowledgments`; `ecology-challenges`; `scorekeeper-practice` | `standing`; `grants` | — | `null` | — |
+| `response-space` | `A` | `finite-theorem-interface` | `interface.normative` | `compiler.surgical`; `engine.blum-mansour`; `theorem.response-learning` | `specification` | — | — | `null` | — |
+| `due-selector-compilation` | `Due → selector` | `compiler-interface` | `interface.normative`; `compiler.surgical` | `engine.blum-mansour` | `public-pre-action-record`; `normative-compiler` | — | `decidable`; `record-computable`; `prospective` | `null` | — |
+| `compiled-surgical-repairs` | `CertifiedSurgicalRepair` | `compiler-output` | `compiler.surgical` | `engine.blum-mansour`; `theorem.response-learning` | `normative-compiler` | — | — | `null` | — |
+| `blum-mansour-engine` | `Blum–Mansour engine` | `learning-engine` | `engine.blum-mansour` | `theorem.response-learning`; `witness.learning-dynamics` | `learner-policy` | — | — | `null` | — |
+| `positive-margin` | `δ_g > 0` | `joint-performance-hypothesis` | `interface.normative` | `theorem.response-learning` | `joint-licensed-response-and-performance` | — | — | `null` | — |
+| `coverage` | `coverage(Due)` | `quantitative-property-of-due` | `interface.coverage` | `theorem.response-learning` | `ecology-trajectory` | — | — | `null` | — |
+| `compiler-loss-blindness` | `compiler ⟂ Loss` | `compiler-discipline` | `audit.compiler-soundness`; `compiler.surgical` | `theorem.response-learning` | `compiler-input-boundary` | — | — | `null` | — |
 
-**Open.** The intended current accounting is actual-trajectory local response learning plus a separate coverage hypothesis. It scores `F_g` against `ℓ_t` at the states actually reached. Full counterfactual-trajectory improvement scores a different run and is a separate Open claim, as separated by the round with verdict [`LOCAL-THEOREM-POSITIVE / NORMATIVE-INTERPRETATION-OPEN`](https://github.com/A-M-Berns/alignment-workspace/tree/6d3bb2b49f0419bc90943f9cfad3be4a2c7bf147/projects/normativity/rounds/2026-08-13-local-regret-normative-learning).
+## Write access and legitimacy
 
-**Open.** Answerability is owing an answer; auditability is the record knowing what became of every debt; efficacy is the answer-demand actually reaching you. The learning theorem consumes the first two; corrigibility consumes the first and third; the Legitimacy subproject is where they meet.
+The learner writes its own acknowledgments and policy. It does not get to decide
+whether a burden is due, and the compiler does not read current loss advantage.
+In the relational fixture, challenges, exposures, and the scorekeeper's practice
+come from other parts of the ecology. Standing and grants may gate what is due,
+but they are excluded from theorem-facing loss because a learner-controlled grant
+created a laundering route.
 
-**Open — unregistered.** The bridge fixture reports `C7CombinedPredicateIndependence` through `tests/test_corrigibility.py::{test_standing_without_access,test_access_without_standing,test_both,test_neither}`, here called **standing–efficacy independence**, but it is not registered. Efficacy claims remain model-relative.
+Answerability is owing an answer; auditability is the record knowing what became
+of every debt; efficacy is the answer-demand actually reaching you. Response
+learning uses the first two. Corrigibility uses the first and the third.
+[Legitimacy](Legitimacy) is where their write and trajectory conditions meet.
+
+## What the theorem does—and does not—cover
+
+The current accounting compares surgical responses against losses on the actual
+trajectory. With a positive margin, low modification regret bounds bad-response
+mass on due occasions. A separate coverage hypothesis turns that bound into a
+vanishing conditional rate. It does not establish that the counterfactual world
+in which the repair was always applied would have improved.
+
+Nor does the abstract theorem solve normative content. It exposes typed sockets
+for `Due`, `Licensed`, and performance. Supplying those sockets soundly is the
+next substantive problem.
+
+## Evidence and verification
+
+- [Crown-jewel final report — `NORMATIVE-RESPONSE-LEARNING-THEOREM-SETTLED`; `BM-FEEDBACK-DYNAMICS-WITNESSED`](https://github.com/A-M-Berns/alignment-workspace/blob/76b65e5cc327ca2f334e829a76548514813ab4b0/prompts/2026-08-13-crown-jewel-learning-theorem-final/REPORT.md)
+- [Three-interface boundary](https://github.com/A-M-Berns/alignment-workspace/blob/76b65e5cc327ca2f334e829a76548514813ab4b0/projects/normativity/rounds/2026-08-13-crown-jewel-learning-theorem/INTERFACES.md)
+- [Compiler soundness and loss-blindness](https://github.com/A-M-Berns/alignment-workspace/blob/76b65e5cc327ca2f334e829a76548514813ab4b0/projects/normativity/rounds/2026-08-13-crown-jewel-learning-theorem/COMPILER_SOUNDNESS.md)
+- [Coverage interface](https://github.com/A-M-Berns/alignment-workspace/blob/76b65e5cc327ca2f334e829a76548514813ab4b0/projects/normativity/rounds/2026-08-13-crown-jewel-learning-theorem/COVERAGE_INTERFACE.md)
+- [Machine-readable interface ledger](https://github.com/A-M-Berns/alignment-workspace/blob/76b65e5cc327ca2f334e829a76548514813ab4b0/state/theorem_interface.json)
+- [Legitimacy loss-dependency audit](https://github.com/A-M-Berns/alignment-workspace/blob/76b65e5cc327ca2f334e829a76548514813ab4b0/projects/normativity/legitimacy/rounds/2026-08-13-relational-scorekeeping-bridge/LOSS_DEPENDENCY_AUDIT.md)

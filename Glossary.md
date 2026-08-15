@@ -46,10 +46,54 @@ This is the canonical human exposition of vocabulary. The repository's `state/vo
 | `Due` | a publicly due burden | `due` |
 | `Answers` | the answering relation/status | `answers` |
 | `A` | finite semantic response space | interface object `response-space` |
-| `E_g` | prospective selector for repair `g` | `selector` |
-| `F_g` | certified causal transformation for repair `g` | `transformation` |
-| `ℓ_t` | bounded prospective loss at date `t` | `charge_vector` |
+| `E_g` | prospective selector compiled from `Due` for repair `g` | `selector` |
+| `F_g` | compiled surgical transformation for repair `g` | `transformation` |
+| `ℓ_t` | bounded prospective performance loss at date `t` | `charge_vector` |
 | `δ_g` | positive improvement margin hypothesized for repair `g` | `margin` |
+
+## Machine-significant vocabulary index
+
+This compact index mirrors the preferred labels and aliases in the repository.
+Definitions remain the human-authored exposition above.
+
+<!-- vocabulary-ledger -->
+| stable ID | preferred | aliases | deprecated aliases |
+|---|---|---|---|
+| `project.normativity` | `Normativity` | — | `Leverage` |
+| `project.legitimacy` | `Legitimacy` | — | — |
+| `quantity.leverage` | `leverage` | — | — |
+| `concept.answerability` | `answerability` | `relational answerability`; `relational normative answerability` | — |
+| `property.auditability` | `auditability` | — | `diachronic bookkeeping` |
+| `property.efficacy` | `efficacy` | — | `effective causal access` |
+| `gap.audit-discontinuity` | `audit discontinuity` | — | — |
+| `book.bounds` | `bounds` | — | — |
+| `book.holdings` | `holdings` | — | — |
+| `practice.objection` | `objection` | — | — |
+| `practice.objection-family` | `objection family` | — | — |
+| `accounting.charge` | `charge` | — | — |
+| `accounting.charges-run` | `charges run` | — | — |
+| `accounting.cap` | `cap` | — | — |
+| `accounting.fencing` | `fencing` | — | — |
+| `model.mechanism` | `mechanism` | — | — |
+| `model.instance` | `instance` | — | — |
+| `response.answering` | `answering` | — | — |
+| `coverage.eventual-route` | `eventual route coverage` | — | — |
+| `pipeline.failure-pattern` | `failure pattern` | — | — |
+| `pipeline.certified-lawful-edit` | `certified lawful edit` | — | — |
+| `pipeline.remediable-pattern` | `remediable pattern` | — | — |
+| `pipeline.filing` | `filing` | — | — |
+| `pipeline.exposed-failure` | `exposed failure` | — | — |
+| `pipeline.lesson` | `lesson` | — | — |
+| `criterion.immanent-self-correction` | `immanent self-correction` | — | — |
+| `notation.commitment` | `C_i(j)` | — | — |
+| `notation.entitlement` | `E_i(j)` | — | — |
+| `notation.incompatibility` | `K_i(j)` | — | — |
+| `notation.due` | `Due` | — | — |
+| `notation.answers` | `Answers` | — | — |
+| `notation.selector` | `E_g` | — | — |
+| `notation.transformation` | `F_g` | — | — |
+| `notation.loss` | `ℓ_t` | — | `ell_t` |
+| `notation.margin` | `δ_g` | — | `delta_g` |
 
 ## Collision awaiting a decision
 
