@@ -58,4 +58,6 @@ This wiki is the human-facing conceptual register. The
 [repository](https://github.com/A-M-Berns/alignment-workspace) is the lab: proofs,
 experiments, statements of record, structured state, and verification live
 there. Evidence links in the wiki use immutable commit pins; the repository's
-rules and state, not the wiki, instruct contributors and agents.
+rules and state, not the wiki, instruct contributors and agents. These pages are
+themselves kept in the repository, under `wiki/`, and changes to them arrive as
+pull requests.
